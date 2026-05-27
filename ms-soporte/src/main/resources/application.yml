@@ -1,10 +1,26 @@
-
 server:
   port: 8089
 
 spring:
   application:
     name: ms-soporte
+    
+  datasource:
+    driver-class-name: org.postgresql.Driver
+    url: jdbc:postgresql://localhost:5433/soporte 
+    username: postgres
+    password: 123
+    
+  jpa:
+    hibernate:
+      ddl-auto: update
+    database: postgresql
+    database-platform: org.hibernate.dialect.PostgreSQLDialect
+    
+
+  kafka:
+    consumer:
+      group-id: soporte-group
 
 eureka:
   client:

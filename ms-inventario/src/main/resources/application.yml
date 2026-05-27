@@ -1,11 +1,25 @@
-
 server:
   port: 8083
 
 spring:
   application:
     name: ms-inventario
-
+    
+  datasource:
+    driver-class-name: org.postgresql.Driver
+    url: jdbc:postgresql://localhost:5433/inventario 
+    username: postgres
+    password: 123
+    
+  jpa:
+    hibernate:
+      ddl-auto: update
+    database: postgresql
+    database-platform: org.hibernate.dialect.PostgreSQLDialect
+    
+  kafka:
+    consumer:
+      group-id: inventario-group
 eureka:
   client:
     service-url:

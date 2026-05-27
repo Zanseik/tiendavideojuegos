@@ -1,10 +1,25 @@
-
 server:
   port: 8088
 
 spring:
   application:
     name: ms-resenas
+    
+  datasource:
+    driver-class-name: org.postgresql.Driver
+    url: jdbc:postgresql://localhost:5433/resenas 
+    username: postgres
+    password: 123
+    
+  jpa:
+    hibernate:
+      ddl-auto: update
+    database: postgresql
+    database-platform: org.hibernate.dialect.PostgreSQLDialect
+
+  kafka:
+    consumer:
+      group-id: resenas-group
 
 eureka:
   client:
