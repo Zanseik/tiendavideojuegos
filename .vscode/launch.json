@@ -1,0 +1,136 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "type": "java",
+      "name": "CatalogApplication",
+      "request": "launch",
+      "mainClass": "cl.pixelplay.catalogo.CatalogApplication",
+      "projectName": "cl-pixelplay-catalogo"
+    },
+    {
+      "type": "java",
+      "name": "PedidosApplication",
+      "request": "launch",
+      "mainClass": "cl.pixelplay.pedidos.PedidosApplication",
+      "projectName": "cl-pixelplay-pedidos"
+    },
+    {
+      "type": "java",
+      "name": "Debug Eureka",
+      "request": "launch",
+      "cwd": "${workspaceFolder}/eureka",
+      "mainClass": "cl.pixelplay.eureka.TiendaEurekaApplication",
+      "projectName": "cl-pixelplay-eureka",
+      "envFile": "${workspaceFolder}/.env"
+    },
+    {
+      "type": "java",
+      "name": "Debug ms-usuarios",
+      "request": "launch",
+      "cwd": "${workspaceFolder}/ms-usuarios",
+      "mainClass": "cl.pixelplay.usuarios.TiendaUsuariosApplication",
+      "projectName": "cl-pixelplay-usuarios",
+      "envFile": "${workspaceFolder}/.env"
+    },
+    {
+      "type": "java",
+      "name": "Debug ms-catalogo",
+      "request": "launch",
+      "cwd": "${workspaceFolder}/ms-catalogo",
+      "mainClass": "cl.pixelplay.catalogo.TiendaCatalogoApplication",
+      "projectName": "cl-pixelplay-catalogo",
+      "envFile": "${workspaceFolder}/.env"
+    },
+    {
+      "type": "java",
+      "name": "Debug ms-inventario",
+      "request": "launch",
+      "cwd": "${workspaceFolder}/ms-inventario",
+      "mainClass": "cl.pixelplay.inventario.TiendaInventarioApplication",
+      "projectName": "cl-pixelplay-inventario",
+      "envFile": "${workspaceFolder}/.env"
+    },
+    {
+      "type": "java",
+      "name": "Debug ms-pedidos",
+      "request": "launch",
+      "cwd": "${workspaceFolder}/ms-pedidos",
+      "mainClass": "cl.pixelplay.pedidos.TiendaPedidosApplication",
+      "projectName": "cl-pixelplay-pedidos",
+      "envFile": "${workspaceFolder}/.env"
+    },
+    {
+      "type": "java",
+      "name": "Debug ms-pagos",
+      "request": "launch",
+      "cwd": "${workspaceFolder}/ms-pagos",
+      "mainClass": "cl.pixelplay.pagos.TiendaPagosApplication",
+      "projectName": "cl-pixelplay-pagos",
+      "envFile": "${workspaceFolder}/.env"
+    },
+    {
+      "type": "java",
+      "name": "Debug ms-biblioteca",
+      "request": "launch",
+      "cwd": "${workspaceFolder}/ms-biblioteca",
+      "mainClass": "cl.pixelplay.biblioteca.TiendaBibliotecaApplication",
+      "projectName": "cl-pixelplay-biblioteca",
+      "envFile": "${workspaceFolder}/.env"
+    },
+    {
+      "type": "java",
+      "name": "Debug ms-notificaciones",
+      "request": "launch",
+      "cwd": "${workspaceFolder}/ms-notificaciones",
+      "mainClass": "cl.pixelplay.notificaciones.TiendaNotificacionesApplication",
+      "projectName": "cl-pixelplay-notificaciones",
+      "envFile": "${workspaceFolder}/.env"
+    },
+    {
+      "type": "java",
+      "name": "Debug ms-resenas",
+      "request": "launch",
+      "cwd": "${workspaceFolder}/ms-resenas",
+      "mainClass": "cl.pixelplay.resenas.TiendaResenasApplication",
+      "projectName": "cl-pixelplay-resenas",
+      "envFile": "${workspaceFolder}/.env"
+    },
+    {
+      "type": "java",
+      "name": "Debug ms-promociones",
+      "request": "launch",
+      "cwd": "${workspaceFolder}/ms-promociones",
+      "mainClass": "cl.pixelplay.promociones.TiendaPromocionesApplication",
+      "projectName": "cl-pixelplay-promociones",
+      "envFile": "${workspaceFolder}/.env"
+    },
+    {
+      "type": "java",
+      "name": "Debug ms-soporte",
+      "request": "launch",
+      "cwd": "${workspaceFolder}/ms-soporte",
+      "mainClass": "cl.pixelplay.soporte.TiendaSoporteApplication",
+      "projectName": "cl-pixelplay-soporte",
+      "envFile": "${workspaceFolder}/.env"
+    }
+  ],
+  "compounds": [
+    {
+      "name": "Debug All Services",
+      "configurations": [
+        "Debug Eureka",
+        "Debug ms-usuarios",
+        "Debug ms-catalogo",
+        "Debug ms-inventario",
+        "Debug ms-pedidos",
+        "Debug ms-pagos",
+        "Debug ms-biblioteca",
+        "Debug ms-notificaciones",
+        "Debug ms-resenas",
+        "Debug ms-promociones",
+        "Debug ms-soporte"
+      ]
+    }
+  ]
+}
